@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.myvpnapp">
+    <application>
+        <service android:name="com.example.myvpnapp.MyVpnService"
+            android:permission="android.permission.BIND_VPN_SERVICE" />
+    </application>
+</manifest>
